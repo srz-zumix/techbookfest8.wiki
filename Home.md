@@ -1,1 +1,2 @@
-Welcome to the techbookfest8 wiki!
+こちらの Wiki では技術書典8 に向けてはじめて本を作成したときの情報をまとめています。
+
